@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Layouts</title>
+    <style>
+        .box {
+            background-color: lightblue;
+            padding: 15px;
+            margin: 5px;
+        }
+
+        .float {
+            float: left;
+            width: 40%;
+        }
+
+        .inline {
+            display: inline-block;
+            width: 40%;
+        }
+
+        .flex {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Float Layout</h2>
+    <div class="box float">Box 1</div>
+    <div class="box float">Box 2</div>
+    <div style="clear: both;"></div>
+
+    <h2>Inline-block Layout</h2>
+    <div class="box inline">Box 1</div>
+    <div class="box inline">Box 2</div>
+
+    <h2>Flexbox Layout</h2>
+    <div class="flex">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+    </div>
+
+</body>
+</html>
