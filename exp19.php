@@ -7,6 +7,7 @@
 <body>
 
     <h2>My First PHP Program</h2>
+    
 
     <?php
         $name = "Rahul";
