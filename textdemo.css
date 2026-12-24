@@ -1,0 +1,11 @@
+<p class = "textDemo">CSS makes text easy to style</p>
+
+<style>
+.textDemo{
+    text-align:center;
+    text-transform:uppercase;
+    text-decoration:underline;
+    letter-spacing:2px;
+    
+}
+</style>
